@@ -12,6 +12,10 @@ const openSans = Open_Sans({
 export const metadata: Metadata = {
   title: "KNHS Oefenen — Design concept",
   description: "Een nieuwe manier om je voor te bereiden op de wedstrijd.",
+  icons: {
+    icon: "/knhs-icon.png",
+    apple: "/knhs-icon.png",
+  },
 };
 
 export default function RootLayout({

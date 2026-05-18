@@ -214,7 +214,10 @@ export default function Home() {
         display: "flex", alignItems: "center", justifyContent: "space-between",
         padding: "0 24px", height: "56px", overflow: "hidden",
       }}>
-        <Image src="/logo.png" alt="Zalt" width={60} height={24} style={{ height: "22px", width: "auto" }} />
+        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+          <Image src="/knhs-icon.png" alt="KNHS" width={32} height={32} style={{ width: "32px", height: "32px", borderRadius: "8px" }} />
+          <Image src="/logo.png" alt="Zalt" width={60} height={24} style={{ height: "18px", width: "auto" }} />
+        </div>
         <span style={{ fontSize: "12px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#8A8A8E", ...SANS }}>
           Design concept
         </span>
