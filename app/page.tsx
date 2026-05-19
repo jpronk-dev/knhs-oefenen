@@ -358,7 +358,7 @@ export default function Home() {
           <span style={{ fontSize: "15px", fontWeight: 700, color: "#0a0a0a", ...SANS }}>KNHS Oefenen</span>
           <span style={{ fontSize: "13px", color: "#ABABAB" }}>Design concept</span>
         </div>
-        <span style={{ fontSize: "12px", color: "#ABABAB" }}>© 2025 Zalt</span>
+        <span style={{ fontSize: "12px", color: "#ABABAB" }}>© 2026 Zalt</span>
       </footer>
 
       {/* Back to top */}
